@@ -11,15 +11,16 @@ the source/repo footer. Class and skill names use the official in-client English
 localization where one exists (Guardian Knight is a KR-only class; its skill
 names were pulled from the localized game data).
 
-## Guides
+## The guide
 
-- **[2026-01-27 — Guardian Knight: 333 "Red Wing" (Conflagration)](patch-2026-01-27.html)**
-  — translation of [Inven post #4100](https://www.inven.co.kr/board/lostark/6469/4100?vtype=pc)
-  (author 업혀가나). Covers the build introduction (Incarnation / Emberless
-  mechanics), engravings, Ark Grid cores + priority, Ark Passive node allocation,
-  the full skill tree with tripods + runes + gem priority, the four-part skill
-  cycle (Encounter / Human Form / Incarnation ±Super Awakening), skill codes,
-  strengths/weaknesses, and a five-question Q&A.
+Single-page translation ([`index.html`](index.html)) of
+[Inven post #4100](https://www.inven.co.kr/board/lostark/6469/4100?vtype=pc)
+(author 업혀가나) — the **Guardian Knight: 333 "Red Wing" (Conflagration)** build,
+posted 2026-01-27. Covers the build introduction (Incarnation / Emberless
+mechanics), engravings, Ark Grid cores + priority, Ark Passive node allocation,
+the full skill tree with tripods + runes + gem priority, the four-part skill
+cycle (Encounter / Human Form / Incarnation ±Super Awakening), skill codes,
+strengths/weaknesses, and a five-question Q&A.
 
 ## Notes
 
